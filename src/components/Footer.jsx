@@ -10,7 +10,11 @@ const Footer = () => {
                     {/* Brand Info */}
                     <div>
                         <Link to="/" className="flex items-center space-x-2 mb-6">
-                            <img src="/images/logo.png" alt="Kamran Salon" className="h-10 w-auto bg-white rounded-full p-1" />
+<img
+  src="/images/logo.png"
+  alt="Kamran Salon"
+  className="h-20 w-auto"
+/>
                             <div className="flex flex-col">
                                 <span className="text-xl font-bold font-serif tracking-wide text-white leading-none">KAMRAN</span>
                                 <span className="text-xs text-gold tracking-[0.2em] font-medium">SALON</span>
@@ -64,7 +68,7 @@ const Footer = () => {
                             </li>
                             <li className="flex items-center">
                                 <Mail size={20} className="text-gold mr-3 flex-shrink-0" />
-                                <span className="text-gray-400 text-sm">mr.kamrankhan4@gmail.com</span>
+                                <span className="text-gray-400 text-sm">mr.kamrankhan67@gmail.com</span>
                             </li>
                         </ul>
                     </div>
